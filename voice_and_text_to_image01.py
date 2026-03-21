@@ -5,6 +5,8 @@ import wavio
 import openai
 import os
 
+import utils.transport
+import utils.session
 # Set your OpenAI API key
 os.environ["OPENAI_API_KEY"] = "HERE YOUR API KEY"
 openai.api_key = os.getenv("OPENAI_API_KEY")
